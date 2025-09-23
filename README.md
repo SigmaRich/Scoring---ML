@@ -37,6 +37,8 @@
 - GitHub (документация и публикация проекта)
 
 ## 📷 Визуализации
+<img width="1334" height="756" alt="image" src="https://github.com/user-attachments/assets/1d788fda-e2ef-4ba3-ba29-cedc0b6cfd15" />
+<img width="1332" height="751" alt="image" src="https://github.com/user-attachments/assets/a5c1a074-5505-4b2c-a9ab-7d041ab0b05d" />
 
 
 ---
